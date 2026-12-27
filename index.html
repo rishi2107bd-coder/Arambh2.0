@@ -78,7 +78,7 @@ footer{text-align:center;color:var(--muted);padding:24px;font-size:.9rem}
 <header>
   <span class="logo">Arambh <b>2.0</b></span>
   <input id="q" class="search" type="search" placeholder="Search motors, sensors, kits…" aria-label="Search products">
-  <a class="btn alt sm help-link" data-ig="" href="https://www.instagram.com/arambhtechco/" target="_blank" rel="noopener" style="text-decoration:none">Help Center</a>
+  
   <button class="btn alt sm sell-control" id="sellBtn">Sell your product</button>
   <a class="btn alt sm owner-link" href="admin.html" style="text-decoration:none">Owner</a>
   <button class="btn sm cart-control" id="cartBtn">Cart (<span id="cnt">0</span>)</button>
@@ -87,11 +87,11 @@ footer{text-align:center;color:var(--muted);padding:24px;font-size:.9rem}
 
 <section class="hero">
   <h1 id="heroH">Every robot starts somewhere.</h1>
-  <p id="heroP">Buy sensors, motors, controllers and kits directly from us. No middleman: we own every product we sell, and we confirm your delivery address with you on Instagram. Have parts you no longer use? List them and sell to other makers.</p>
-  <div class="row"><a class="btn" href="#shop" style="text-decoration:none">Browse products</a><a class="btn alt" data-ig="" href="https://www.instagram.com/arambhtechco/" target="_blank" rel="noopener" style="text-decoration:none;color:var(--ink)">Chat on Instagram</a><button class="btn alt" id="sellBtn2" style="color:var(--ink)">Sell your product</button></div>
-<div class="notice"><b>Before you buy:</b> please message us on Instagram to confirm stock, price and delivery. Then place your order here.</div>
+  <p id="heroP">Buy sensors, motors, controllers and kits directly from us. No middleman: we own every product we sell. We confirm order and delivery details before shipping. Have parts you no longer use? List them and sell to other makers.</p>
+  <div class="row"><a class="btn" href="#shop" style="text-decoration:none">Browse products</a><button class="btn alt" id="sellBtn2" style="color:var(--ink)">Sell your product</button></div>
+<div class="notice"><b>Before you buy:</b> review the product details and confirm availability and delivery information before placing your order.</div>
 </section>
-<div class="how"><div><b>1 · Choose</b><span>Add robotics parts to your cart.</span></div><div><b>2 · Chat</b><span>Send your order on Instagram.</span></div><div><b>3 · Delivered</b><span>We confirm your address and ship. No middleman.</span></div></div>
+<div class="how"><div><b>1 · Choose</b><span>Add robotics parts to your cart.</span></div><div><b>2 · Order</b><span>Review and copy your order details.</span></div><div><b>3 · Delivered</b><span>We confirm your address and ship. No middleman.</span></div></div>
 
 <main id="shop">
   <div class="chips" id="chips" role="group" aria-label="Categories"></div>
@@ -100,31 +100,31 @@ footer{text-align:center;color:var(--muted);padding:24px;font-size:.9rem}
   </div>
   <div class="grid" id="grid" style="margin-top:16px"></div>
 </main>
-<footer>Arambh 2.0 · Sold directly by us, no middleman. Questions or delivery address: <a data-ig="" href="https://www.instagram.com/arambhtechco/" target="_blank" rel="noopener" style="color:inherit">Message us on Instagram</a></footer>
+<footer>Arambh 2.0 · Sold directly by us, no middleman.</footer>
 
 <dialog id="cartDlg"><h2>Your cart</h2><div id="cartBody"></div>
-  <p class="meta">Instagram can’t prefill messages, so we show your order for you to copy. Send it in the chat and add your delivery address.</p><div class="total"><span>Total</span><span id="cartTotal">₹0</span></div>
-  <div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn alt sm" data-close="">Keep shopping</button><button class="btn sm" id="checkout">Order on Instagram</button></div>
+  <p class="meta">Your order details are shown below so you can copy and share them with the seller.</p><div class="total"><span>Total</span><span id="cartTotal">₹0</span></div>
+  <div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn alt sm" data-close="">Keep shopping</button><button class="btn sm" id="checkout">Prepare order</button></div>
 </dialog>
 
 <dialog id="sellDlg"><h2>Sell your product</h2>
-  <p class="meta">Fill in the details. When you publish, we show them so you can send them to our Instagram account and agree on the delivery address.</p>
+  <p class="meta">Fill in the details. When you publish, your listing details will be prepared for you to copy and share.</p>
   <form id="sellForm" onsubmit="return false">
     <label for="f_name">Product name</label><input id="f_name" required="" maxlength="60">
     <label for="f_cat">Category</label><select id="f_cat"></select>
     <label for="f_cond">Condition</label><select id="f_cond"><option>New</option><option>Used – like new</option><option>Used – good</option></select>
     <label for="f_price">Your price (₹). We add ₹<span class="mk">30</span> on the site.</label><input id="f_price" type="number" min="1" required="">
     <label for="f_seller">Your name or shop</label><input id="f_seller" required="" maxlength="40">
-    <label for="f_contact">Your Instagram id or phone</label><input id="f_contact" required="" maxlength="40">
+    <label for="f_contact">Your phone or contact details</label><input id="f_contact" required="" maxlength="40">
     <label for="f_desc">Short description</label><textarea id="f_desc" rows="2" maxlength="140"></textarea>
     <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px"><button type="button" class="btn alt sm" data-close="">Cancel</button><button type="submit" class="btn sm" id="publish">Publish listing</button></div>
   </form>
 </dialog>
 
-<dialog id="sentDlg"><h2 id="sentH">Ready to send</h2><p class="meta" id="sentP"></p><textarea id="sentTxt" rows="6" readonly=""></textarea><div style="display:flex;gap:8px;justify-content:flex-end;margin-top:14px"><button class="btn alt sm" data-close="">Close</button><a class="btn sm" data-ig="" href="https://www.instagram.com/arambhtechco/" target="_blank" rel="noopener" style="text-decoration:none">Open Instagram</a></div></dialog>
+<dialog id="sentDlg"><h2 id="sentH">Ready to send</h2><p class="meta" id="sentP"></p><textarea id="sentTxt" rows="6" readonly=""></textarea><div style="display:flex;gap:8px;justify-content:flex-end;margin-top:14px"><button class="btn alt sm" data-close="">Close</button><button class="btn sm" id="copyDetails">Copy details</button></div></dialog>
 
 
-<a class="btn fab" data-ig="" href="https://www.instagram.com/arambhtechco/" target="_blank" rel="noopener">💬 Chat with seller</a>
+
 <div class="toast" id="toast" role="status"></div>
 <script>
 if(typeof CFG==="undefined"||/YOUR-/.test(CFG.url)){var _e=document.getElementById("resultTitle");if(_e)_e.textContent="Setup needed: open config.js (same folder as this file) and paste your Supabase URL and anon key.";throw new Error("config.js not set")}
@@ -132,20 +132,19 @@ const $=id=>document.getElementById(id);
 const db=supabase.createClient(CFG.url,CFG.key);
 const ICON={"Sensors":"📡","Motors & drivers":"⚙️","Controllers":"🧠","Robot kits":"🤖","Batteries & power":"🔋","Tools & parts":"🛠️"};
 const CATS={"Sensors":"#2E86C1","Motors & drivers":"#E67E22","Controllers":"#16A085","Robot kits":"#8E44AD","Batteries & power":"#C0392B","Tools & parts":"#5D6D7E"};
-let S={settings:{ig:"arambhtechco",markup:30,heroTitle:"",heroText:""},products:[]},local=[],cart=[],cat="All";
+let S={settings:{markup:30,heroTitle:"",heroText:""},products:[]},local=[],cart=[],cat="All";
 try{const s=JSON.parse(localStorage.getItem("arambh_listings2")||"[]");if(Array.isArray(s))local=s}catch(e){}
 const MK=()=>Math.max(0,+S.settings.markup||0),pr=p=>p.price+MK(),all=()=>local.concat(S.products);
 const inr=n=>"₹"+n.toLocaleString("en-IN");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function toast(m){const t=$("toast");t.textContent=m;t.classList.add("on");setTimeout(()=>t.classList.remove("on"),2400)}
 function applySettings(){const s=S.settings;if(s.heroTitle)$("heroH").textContent=s.heroTitle;if(s.heroText)$("heroP").textContent=s.heroText;
- document.querySelectorAll("a[data-ig]").forEach(a=>a.href="https://www.instagram.com/"+encodeURIComponent(s.ig)+"/");
  document.querySelectorAll(".mk").forEach(e=>e.textContent=MK())}
 async function load(){
  const [p,s]=await Promise.all([db.from("products").select("*").neq("status","hidden").order("created_at",{ascending:false}),db.from("settings").select("*").eq("id",1).maybeSingle()]);
  if(p.error){$("resultTitle").textContent="Could not load products";return}
  S.products=p.data.map(r=>({id:r.id,name:r.name,cat:r.cat,cond:r.cond,price:r.price,desc:r.description,img:r.image_url,official:r.official,seller:r.seller,status:(r.status==="soldout"||r.stock<=0)?"soldout":"available"}));
- if(s.data)S.settings={ig:s.data.ig,markup:s.data.markup,heroTitle:s.data.hero_title,heroText:s.data.hero_text};
+ if(s.data)S.settings={markup:s.data.markup,heroTitle:s.data.hero_title,heroText:s.data.hero_text};
  applySettings();chips();render();drawCart()}
 function chips(){$("chips").innerHTML=["All",...Object.keys(CATS)].map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join("");$("f_cat").innerHTML=Object.keys(CATS).map(c=>`<option>${esc(c)}</option>`).join("")}
 function render(){
@@ -155,31 +154,30 @@ function render(){
  $("resultTitle").textContent=(cat==="All"?"All products":cat)+" ("+l.length+")";
  $("grid").innerHTML=l.length?l.map(p=>`<article class="card"><div class="thumb" style="background:${CATS[p.cat]||"#888"}22">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'📦'}))">`:`<span aria-hidden="true">${ICON[p.cat]||"🔩"}</span>`}</div>
  <div class="info"><span class="tag ${p.cond==="New"?"":"used"}">${esc(p.cond)}</span><h3>${esc(p.name)}</h3><div class="meta">${esc(p.desc)}</div><div class="meta">${p.official?"Sold directly by Arambh 2.0":"Community seller: "+esc(p.seller)}</div><div class="price">${inr(pr(p))}</div>
- ${p.status==="soldout"?'<button class="btn sm" disabled>Sold out</button>':`<div class="acts"><button class="btn sm" data-add="${esc(p.id)}">Add to cart</button><button class="btn alt sm" data-ask="${esc(p.id)}">Ask on Instagram</button></div>`}</div></article>`).join(""):`<div class="empty" style="grid-column:1/-1">No products match. Try another category.</div>`}
+ ${p.status==="soldout"?'<button class="btn sm" disabled>Sold out</button>':`<div class="acts"><button class="btn sm" data-add="${esc(p.id)}">Add to cart</button><button class="btn alt sm" data-ask="${esc(p.id)}">Product details</button></div>`}</div></article>`).join(""):`<div class="empty" style="grid-column:1/-1">No products match. Try another category.</div>`}
 const inCart=()=>cart.map(id=>all().find(p=>p.id==id)).filter(Boolean);
 function drawCart(){const l=inCart();$("cnt").textContent=l.length;
  $("cartBody").innerHTML=l.length?l.map(p=>`<div class="cartrow"><span>${esc(p.name)}<br><span class="meta">${esc(p.official?"Arambh 2.0":p.seller)}</span></span><span>${inr(pr(p))} <button class="btn alt sm" data-rm="${esc(p.id)}">Remove</button></span></div>`).join(""):`<div class="empty">Your cart is empty.</div>`;
  $("cartTotal").textContent=inr(l.reduce((a,p)=>a+pr(p),0))}
 function showSend(h,p,t){$("sentH").textContent=h;$("sentP").textContent=p;$("sentTxt").value=t;$("sentDlg").showModal()}
-document.addEventListener("click",e=>{const ig=e.target.closest&&e.target.closest("a[data-ig]");
- if(ig){e.preventDefault();const w=window.open(ig.href,"_blank","noopener");if(!w)location.href=ig.href;return}
- const t=e.target,d=t.dataset;
+document.addEventListener("click",e=>{const t=e.target,d=t.dataset;
  if(d.c){cat=d.c;chips();render()}
  if(d.add){cart.push(d.add);drawCart();toast("Added to cart")}
- if(d.ask){const p=all().find(x=>x.id==d.ask);showSend("Ask the seller","Copy this message and send it on Instagram.","Hi Arambh 2.0, I am interested in: "+p.name+" ("+inr(pr(p))+"). Is it available? My city: ")}
+ if(d.ask){const p=all().find(x=>x.id==d.ask);showSend("Product details","Share these product details with the seller if you have their contact information.",p.name+"\nPrice: "+inr(pr(p))+"\nDescription: "+(p.desc||"No description available."))}
  if(d.rm){const i=cart.findIndex(x=>x==d.rm);if(i>-1)cart.splice(i,1);drawCart()}
  if(t.hasAttribute("data-close"))t.closest("dialog").close()});
-$("q").oninput=render;$("sort").onchange=render;
+$("copyDetails")?.addEventListener("click",async()=>{try{await navigator.clipboard.writeText($("sentTxt").value);toast("Details copied")}catch(e){$("sentTxt").select();toast("Select and copy the details")}});
+ $("q").oninput=render;$("sort").onchange=render;
 $("cartBtn").onclick=()=>{drawCart();$("cartDlg").showModal()};
 $("sellBtn").onclick=$("sellBtn2").onclick=()=>$("sellDlg").showModal();
 $("checkout").onclick=()=>{const l=inCart();if(!l.length){toast("Add a product first");return}
- showSend("Order ready","Copy this order and send it on Instagram with your delivery address.","Hi Arambh 2.0, I want to order:\n"+l.map(p=>"- "+p.name+" ("+inr(pr(p))+")").join("\n")+"\nTotal: "+inr(l.reduce((a,p)=>a+pr(p),0))+"\nMy delivery address: ");
+ showSend("Order details ready","Copy these details and share them with the seller to confirm your order and delivery.","Arambh 2.0 order:\n"+l.map(p=>"- "+p.name+" ("+inr(pr(p))+")").join("\n")+"\nTotal: "+inr(l.reduce((a,p)=>a+pr(p),0))+"\nMy delivery address: ");
  cart=[];drawCart();$("cartDlg").close()};
 $("sellForm").addEventListener("submit",()=>{const f=$("sellForm");if(!f.reportValidity())return;
  const p={id:"L"+Date.now(),name:$("f_name").value.trim(),cat:$("f_cat").value,cond:$("f_cond").value,price:Math.round(+$("f_price").value),seller:$("f_seller").value.trim(),desc:$("f_desc").value.trim()||"No description.",official:false,status:"available"};
  local.unshift(p);try{localStorage.setItem("arambh_listings2",JSON.stringify(local))}catch(e){}
  const c=$("f_contact").value.trim();f.reset();$("sellDlg").close();cat="All";chips();render();
- showSend("Listing ready","Send these details on Instagram so we can connect you with buyers.","Hi Arambh 2.0, I want to sell on your site:\n"+p.name+" | "+p.cat+" | "+p.cond+" | "+inr(p.price)+"\nSeller: "+p.seller+" ("+c+")\n"+p.desc)});
+ showSend("Listing details ready","Copy these details and share them with interested buyers.","Arambh 2.0 listing:\n"+p.name+" | "+p.cat+" | "+p.cond+" | "+inr(p.price)+"\nSeller: "+p.seller+" ("+c+")\n"+p.desc)});
 /* Realtime: any admin change to products/settings refetches instantly */
 db.channel("live").on("postgres_changes",{event:"*",schema:"public",table:"products"},load).on("postgres_changes",{event:"*",schema:"public",table:"settings"},load).subscribe();
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)load()});
